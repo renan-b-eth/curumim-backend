@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+twilio
+aiofiles
+librosa
+numpy
+pandas
+scipy
+boto3
+python-multipart  # <--- Adicione esta linha!
